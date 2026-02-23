@@ -1,0 +1,31 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - generated_data:/app/generated
+      - db_data:/app/data
+    environment:
+      - LEGAL_COMMS_DATABASE_URL=sqlite:///./data/legal_comms.db
+      - LEGAL_COMMS_CORS_ORIGINS=["http://localhost:8501"]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  frontend:
+    build: .
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    command: ["streamlit", "run", "frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--server.address", "0.0.0.0"]
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+
+volumes:
+  generated_data:
+  db_data:
