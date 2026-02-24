@@ -4,6 +4,8 @@
 
 A template engine that generates common legal communications (breach/cure notices, privacy incident notifications, contract award/rejection letters, vendor termination letters, legal hold notices, regulatory inquiry responses, board/executive legal updates) from structured inputs. Outputs Word (.docx) format. Includes an audit log of all generated communications with search/filter. Optional Claude AI integration (BYOK) for tone and jurisdiction customization.
 
+Part of the Legal Quant portfolio. **MIT License.** The copyright line in the LICENSE file must read: `Copyright (c) 2026 Noam Raz and Pleasant Secret Labs`.
+
 ## Architecture
 
 - **Pattern:** API-first — FastAPI backend handles all logic; Streamlit is a thin HTTP client that calls the API via httpx
