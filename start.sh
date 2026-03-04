@@ -51,7 +51,7 @@ done
 
 # Start Streamlit frontend
 echo "Starting frontend on http://localhost:8501 ..."
-streamlit run frontend/app.py --server.port 8501 --server.headless true &
+streamlit run lce_frontend/app.py --server.port 8501 --server.headless true &
 STREAMLIT_PID=$!
 
 echo ""

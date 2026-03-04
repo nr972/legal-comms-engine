@@ -15,9 +15,9 @@ if "anthropic_api_key" not in st.session_state:
 
 # Page navigation
 pages = {
-    "Generate Communication": "frontend/pages/generate.py",
-    "Communication Log": "frontend/pages/log.py",
-    "Settings": "frontend/pages/settings.py",
+    "Generate Communication": "lce_frontend/pages/generate.py",
+    "Communication Log": "lce_frontend/pages/log.py",
+    "Settings": "lce_frontend/pages/settings.py",
 }
 
 st.sidebar.title("Legal Comms Engine")
@@ -26,11 +26,11 @@ selection = st.sidebar.radio("Navigate", list(pages.keys()))
 
 # Import and run the selected page
 if selection == "Generate Communication":
-    from frontend.pages.generate import render
+    from lce_frontend.pages.generate import render
     render()
 elif selection == "Communication Log":
-    from frontend.pages.log import render
+    from lce_frontend.pages.log import render
     render()
 elif selection == "Settings":
-    from frontend.pages.settings import render
+    from lce_frontend.pages.settings import render
     render()

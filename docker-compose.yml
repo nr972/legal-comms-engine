@@ -22,7 +22,7 @@ services:
     depends_on:
       api:
         condition: service_healthy
-    command: ["streamlit", "run", "frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--server.address", "0.0.0.0"]
+    command: ["streamlit", "run", "lce_frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--server.address", "0.0.0.0"]
     environment:
       - STREAMLIT_SERVER_HEADLESS=true
 

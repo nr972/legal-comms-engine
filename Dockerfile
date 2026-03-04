@@ -10,7 +10,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Copy project files
 COPY pyproject.toml .
 COPY api/ api/
-COPY frontend/ frontend/
+COPY lce_frontend/ lce_frontend/
 COPY scripts/ scripts/
 COPY templates/ templates/
 COPY CLAUDE.md LICENSE README.md ./

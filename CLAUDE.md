@@ -44,7 +44,7 @@ legal-comms-engine/
 │       ├── template_engine.py # docxtpl rendering + Jinja2 injection sanitization
 │       ├── claude_service.py  # Anthropic SDK wrapper (transient client per request)
 │       └── file_service.py    # Safe path resolution + traversal prevention
-├── frontend/
+├── lce_frontend/
 │   ├── app.py                 # Main entry + sidebar navigation
 │   ├── utils.py               # APIClient HTTP wrapper
 │   └── pages/
@@ -82,7 +82,7 @@ python scripts/create_templates.py
 uvicorn api.main:app --reload --port 8000
 
 # Run frontend
-streamlit run frontend/app.py --server.port 8501
+streamlit run lce_frontend/app.py --server.port 8501
 
 # Run tests
 pytest

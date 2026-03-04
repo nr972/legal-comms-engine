@@ -13,7 +13,7 @@ for i in {1..30}; do
 done
 
 # Start Streamlit frontend (foreground)
-streamlit run frontend/app.py \
+streamlit run lce_frontend/app.py \
     --server.port 8501 \
     --server.headless true \
     --server.address 0.0.0.0

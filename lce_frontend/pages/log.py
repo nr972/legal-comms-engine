@@ -1,6 +1,6 @@
 import streamlit as st
 
-from frontend.utils import APIClient
+from lce_frontend.utils import APIClient
 
 COMM_TYPE_OPTIONS = [
     "",

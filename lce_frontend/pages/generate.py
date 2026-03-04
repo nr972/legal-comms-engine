@@ -1,6 +1,6 @@
 import streamlit as st
 
-from frontend.utils import APIClient
+from lce_frontend.utils import APIClient
 
 
 TONE_OPTIONS = ["formal", "firm", "conciliatory", "neutral", "urgent"]

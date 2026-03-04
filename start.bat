@@ -40,7 +40,7 @@ timeout /t 5 /nobreak >nul
 
 REM Start Streamlit frontend
 echo Starting frontend on http://localhost:8501 ...
-start /B streamlit run frontend\app.py --server.port 8501 --server.headless true
+start /B streamlit run lce_frontend\app.py --server.port 8501 --server.headless true
 
 echo.
 echo ===================================

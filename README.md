@@ -43,7 +43,7 @@ python scripts/create_templates.py
 uvicorn api.main:app --reload --port 8000
 
 # Terminal 2: Start frontend
-streamlit run frontend/app.py --server.port 8501
+streamlit run lce_lce_frontend/app.py --server.port 8501
 ```
 
 ---
@@ -114,7 +114,7 @@ api/                  FastAPI backend
   schemas/            Pydantic models (including communication type registry)
   services/           Business logic (generator, template engine, Claude service)
   models/             SQLAlchemy ORM models
-frontend/             Streamlit web interface
+lce_frontend/             Streamlit web interface
   pages/              Generate, Log, Settings pages
 templates/            .docx template files with Jinja2 placeholders
 data/sample/          Synthetic example data
